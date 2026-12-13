@@ -1,0 +1,623 @@
+{
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "total_duration": 47.094,
+  "master_audio": "audio\\master_mix.wav",
+  "scenes": [
+    {
+      "id": "hook",
+      "badge": "INTRO",
+      "title": "Meet Folio",
+      "text": "Meet Folio \u2014 your offline-first Markdown workspace, built in pure vanilla web tech for both desktop and mobile.",
+      "wav": "audio\\hook.wav",
+      "pad_before": 0.25,
+      "speech_duration": 6.432,
+      "duration": 7.082,
+      "words": [
+        {
+          "word": "Meet",
+          "offset": 0.1,
+          "duration": 0.247625
+        },
+        {
+          "word": "Folio",
+          "offset": 0.359416,
+          "duration": 0.495291
+        },
+        {
+          "word": "your",
+          "offset": 0.996208,
+          "duration": 0.1415
+        },
+        {
+          "word": "offline-first",
+          "offset": 1.149541,
+          "duration": 0.7665
+        },
+        {
+          "word": "Markdown",
+          "offset": 1.927833,
+          "duration": 0.400958
+        },
+        {
+          "word": "workspace",
+          "offset": 2.340583,
+          "duration": 0.707541
+        },
+        {
+          "word": "built",
+          "offset": 3.248583,
+          "duration": 0.188666
+        },
+        {
+          "word": "in",
+          "offset": 3.449041,
+          "duration": 0.094333
+        },
+        {
+          "word": "pure",
+          "offset": 3.555208,
+          "duration": 0.283
+        },
+        {
+          "word": "vanilla",
+          "offset": 3.85,
+          "duration": 0.318416
+        },
+        {
+          "word": "web",
+          "offset": 4.180208,
+          "duration": 0.224041
+        },
+        {
+          "word": "tech",
+          "offset": 4.416041,
+          "duration": 0.224041
+        },
+        {
+          "word": "for",
+          "offset": 4.651875,
+          "duration": 0.117916
+        },
+        {
+          "word": "both",
+          "offset": 4.781583,
+          "duration": 0.271208
+        },
+        {
+          "word": "desktop",
+          "offset": 5.064625,
+          "duration": 0.542458
+        },
+        {
+          "word": "and",
+          "offset": 5.642458,
+          "duration": 0.07075
+        },
+        {
+          "word": "mobile",
+          "offset": 5.725,
+          "duration": 0.365583
+        }
+      ],
+      "start": 0.0,
+      "end": 7.082
+    },
+    {
+      "id": "editor",
+      "badge": "01 \u2022 EDITOR",
+      "title": "Edit, Split & Preview",
+      "text": "Write effortlessly with Edit, Split, and Preview modes, live word counts, callouts, tables, and code blocks with one-click copy.",
+      "wav": "audio\\editor.wav",
+      "pad_before": 0.22,
+      "speech_duration": 8.28,
+      "duration": 8.9,
+      "words": [
+        {
+          "word": "Write",
+          "offset": 0.1,
+          "duration": 0.283
+        },
+        {
+          "word": "effortlessly",
+          "offset": 0.406583,
+          "duration": 0.507083
+        },
+        {
+          "word": "with",
+          "offset": 0.925458,
+          "duration": 0.153291
+        },
+        {
+          "word": "Edit",
+          "offset": 1.102375,
+          "duration": 0.271208
+        },
+        {
+          "word": "Split",
+          "offset": 1.692,
+          "duration": 0.389166
+        },
+        {
+          "word": "and",
+          "offset": 2.423125,
+          "duration": 0.07075
+        },
+        {
+          "word": "Preview",
+          "offset": 2.505666,
+          "duration": 0.365583
+        },
+        {
+          "word": "modes",
+          "offset": 2.883,
+          "duration": 0.365583
+        },
+        {
+          "word": "live",
+          "offset": 3.555208,
+          "duration": 0.235833
+        },
+        {
+          "word": "word",
+          "offset": 3.802833,
+          "duration": 0.21225
+        },
+        {
+          "word": "counts",
+          "offset": 4.026875,
+          "duration": 0.4835
+        },
+        {
+          "word": "callouts",
+          "offset": 4.699041,
+          "duration": 0.601416
+        },
+        {
+          "word": "tables",
+          "offset": 5.524541,
+          "duration": 0.518875
+        },
+        {
+          "word": "and",
+          "offset": 6.243875,
+          "duration": 0.117916
+        },
+        {
+          "word": "code",
+          "offset": 6.373583,
+          "duration": 0.283
+        },
+        {
+          "word": "blocks",
+          "offset": 6.668416,
+          "duration": 0.365583
+        },
+        {
+          "word": "with",
+          "offset": 7.04575,
+          "duration": 0.117916
+        },
+        {
+          "word": "one-click",
+          "offset": 7.175458,
+          "duration": 0.342
+        },
+        {
+          "word": "copy",
+          "offset": 7.52925,
+          "duration": 0.400958
+        }
+      ],
+      "start": 7.082,
+      "end": 15.982
+    },
+    {
+      "id": "knowledge",
+      "badge": "02 \u2022 KNOWLEDGE GRAPH",
+      "title": "Wiki Links & Outline",
+      "text": "Connect your notes with Wiki Links, automatic backlinks, inline hashtags, and a live document outline.",
+      "wav": "audio\\knowledge.wav",
+      "pad_before": 0.22,
+      "speech_duration": 5.904,
+      "duration": 6.524,
+      "words": [
+        {
+          "word": "Connect",
+          "offset": 0.1,
+          "duration": 0.342
+        },
+        {
+          "word": "your",
+          "offset": 0.453791,
+          "duration": 0.082541
+        },
+        {
+          "word": "notes",
+          "offset": 0.548125,
+          "duration": 0.235833
+        },
+        {
+          "word": "with",
+          "offset": 0.79575,
+          "duration": 0.117916
+        },
+        {
+          "word": "Wiki",
+          "offset": 0.925458,
+          "duration": 0.259416
+        },
+        {
+          "word": "Links",
+          "offset": 1.196708,
+          "duration": 0.41275
+        },
+        {
+          "word": "automatic",
+          "offset": 1.739166,
+          "duration": 0.424541
+        },
+        {
+          "word": "backlinks",
+          "offset": 2.175458,
+          "duration": 0.577833
+        },
+        {
+          "word": "inline",
+          "offset": 2.918416,
+          "duration": 0.306583
+        },
+        {
+          "word": "hashtags",
+          "offset": 3.236791,
+          "duration": 0.7665
+        },
+        {
+          "word": "and",
+          "offset": 4.215583,
+          "duration": 0.129708
+        },
+        {
+          "word": "a",
+          "offset": 4.357083,
+          "duration": 0.0471659
+        },
+        {
+          "word": "live",
+          "offset": 4.416041,
+          "duration": 0.306583
+        },
+        {
+          "word": "document",
+          "offset": 4.734416,
+          "duration": 0.41275
+        },
+        {
+          "word": "outline",
+          "offset": 5.158958,
+          "duration": 0.400958
+        }
+      ],
+      "start": 15.982,
+      "end": 22.506
+    },
+    {
+      "id": "productivity",
+      "badge": "03 \u2022 WORKFLOW",
+      "title": "Checklists & Quick Jump",
+      "text": "Toggle task checklists directly in Preview mode, pin priority pages, and jump anywhere instantly with Control K.",
+      "wav": "audio\\productivity.wav",
+      "pad_before": 0.22,
+      "speech_duration": 6.6,
+      "duration": 7.22,
+      "words": [
+        {
+          "word": "Toggle",
+          "offset": 0.1,
+          "duration": 0.400958
+        },
+        {
+          "word": "task",
+          "offset": 0.51275,
+          "duration": 0.283
+        },
+        {
+          "word": "checklists",
+          "offset": 0.807541,
+          "duration": 0.459916
+        },
+        {
+          "word": "directly",
+          "offset": 1.27925,
+          "duration": 0.459916
+        },
+        {
+          "word": "in",
+          "offset": 1.750958,
+          "duration": 0.094333
+        },
+        {
+          "word": "Preview",
+          "offset": 1.857083,
+          "duration": 0.365583
+        },
+        {
+          "word": "mode",
+          "offset": 2.234416,
+          "duration": 0.294791
+        },
+        {
+          "word": "pin",
+          "offset": 2.81225,
+          "duration": 0.188666
+        },
+        {
+          "word": "priority",
+          "offset": 3.01275,
+          "duration": 0.495291
+        },
+        {
+          "word": "pages",
+          "offset": 3.519791,
+          "duration": 0.507083
+        },
+        {
+          "word": "and",
+          "offset": 4.227375,
+          "duration": 0.094333
+        },
+        {
+          "word": "jump",
+          "offset": 4.3335,
+          "duration": 0.200458
+        },
+        {
+          "word": "anywhere",
+          "offset": 4.68725,
+          "duration": 0.342
+        },
+        {
+          "word": "instantly",
+          "offset": 5.041041,
+          "duration": 0.41275
+        },
+        {
+          "word": "with",
+          "offset": 5.465583,
+          "duration": 0.1415
+        },
+        {
+          "word": "Control",
+          "offset": 5.618875,
+          "duration": 0.365583
+        },
+        {
+          "word": "K",
+          "offset": 5.996208,
+          "duration": 0.259416
+        }
+      ],
+      "start": 22.506,
+      "end": 29.726
+    },
+    {
+      "id": "adaptive",
+      "badge": "04 \u2022 ADAPTIVE PWA",
+      "title": "Light, Dark & Mobile",
+      "text": "Switch between Warm Cream and Obsidian Dark themes, or install Folio as a standalone app with full offline caching.",
+      "wav": "audio\\adaptive.wav",
+      "pad_before": 0.22,
+      "speech_duration": 6.96,
+      "duration": 7.58,
+      "words": [
+        {
+          "word": "Switch",
+          "offset": 0.1,
+          "duration": 0.342
+        },
+        {
+          "word": "between",
+          "offset": 0.453791,
+          "duration": 0.353791
+        },
+        {
+          "word": "Warm",
+          "offset": 0.819333,
+          "duration": 0.342
+        },
+        {
+          "word": "Cream",
+          "offset": 1.173125,
+          "duration": 0.353791
+        },
+        {
+          "word": "and",
+          "offset": 1.56225,
+          "duration": 0.117916
+        },
+        {
+          "word": "Obsidian",
+          "offset": 1.692,
+          "duration": 0.471708
+        },
+        {
+          "word": "Dark",
+          "offset": 2.175458,
+          "duration": 0.259416
+        },
+        {
+          "word": "themes",
+          "offset": 2.446708,
+          "duration": 0.495291
+        },
+        {
+          "word": "or",
+          "offset": 3.177833,
+          "duration": 0.094333
+        },
+        {
+          "word": "install",
+          "offset": 3.283958,
+          "duration": 0.41275
+        },
+        {
+          "word": "Folio",
+          "offset": 3.7085,
+          "duration": 0.4835
+        },
+        {
+          "word": "as",
+          "offset": 4.203791,
+          "duration": 0.117916
+        },
+        {
+          "word": "a",
+          "offset": 4.3335,
+          "duration": 0.0471659
+        },
+        {
+          "word": "standalone",
+          "offset": 4.392458,
+          "duration": 0.636791
+        },
+        {
+          "word": "app",
+          "offset": 5.041041,
+          "duration": 0.235833
+        },
+        {
+          "word": "with",
+          "offset": 5.288666,
+          "duration": 0.106125
+        },
+        {
+          "word": "full",
+          "offset": 5.406583,
+          "duration": 0.283
+        },
+        {
+          "word": "offline",
+          "offset": 5.701416,
+          "duration": 0.424541
+        },
+        {
+          "word": "caching",
+          "offset": 6.13775,
+          "duration": 0.471708
+        }
+      ],
+      "start": 29.726,
+      "end": 37.306
+    },
+    {
+      "id": "export",
+      "badge": "05 \u2022 ZERO LOCK-IN",
+      "title": "Portable Everywhere",
+      "text": "Import and export anytime in Markdown, HTML, PDF, or JSON backups. Your notes stay yours\u2014start writing in Folio.",
+      "wav": "audio\\export.wav",
+      "pad_before": 0.22,
+      "speech_duration": 8.568,
+      "duration": 9.788,
+      "words": [
+        {
+          "word": "Import",
+          "offset": 0.1,
+          "duration": 0.459916
+        },
+        {
+          "word": "and",
+          "offset": 0.595291,
+          "duration": 0.082541
+        },
+        {
+          "word": "export",
+          "offset": 0.689625,
+          "duration": 0.377375
+        },
+        {
+          "word": "anytime",
+          "offset": 1.161333,
+          "duration": 0.389166
+        },
+        {
+          "word": "in",
+          "offset": 1.56225,
+          "duration": 0.082541
+        },
+        {
+          "word": "Markdown",
+          "offset": 1.656583,
+          "duration": 0.4835
+        },
+        {
+          "word": "HTML",
+          "offset": 2.423125,
+          "duration": 0.648583
+        },
+        {
+          "word": "PDF",
+          "offset": 3.425458,
+          "duration": 0.648583
+        },
+        {
+          "word": "or",
+          "offset": 4.416041,
+          "duration": 0.058958
+        },
+        {
+          "word": "JSON",
+          "offset": 4.486791,
+          "duration": 0.459916
+        },
+        {
+          "word": "backups",
+          "offset": 4.9585,
+          "duration": 0.55425
+        },
+        {
+          "word": "Your",
+          "offset": 5.851875,
+          "duration": 0.188666
+        },
+        {
+          "word": "notes",
+          "offset": 6.052375,
+          "duration": 0.200458
+        },
+        {
+          "word": "stay",
+          "offset": 6.264625,
+          "duration": 0.21225
+        },
+        {
+          "word": "yours",
+          "offset": 6.488666,
+          "duration": 0.318416
+        },
+        {
+          "word": "start",
+          "offset": 7.0665,
+          "duration": 0.294791
+        },
+        {
+          "word": "writing",
+          "offset": 7.373125,
+          "duration": 0.271208
+        },
+        {
+          "word": "in",
+          "offset": 7.656125,
+          "duration": 0.082541
+        },
+        {
+          "word": "Folio",
+          "offset": 7.750458,
+          "duration": 0.471708
+        }
+      ],
+      "start": 37.306,
+      "end": 47.094
+    }
+  ]
+}

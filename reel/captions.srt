@@ -1,0 +1,83 @@
+1
+00:00:00,350 --> 00:00:03,298
+Meet Folio your offline-first Markdown workspace
+
+2
+00:00:03,499 --> 00:00:05,016
+built in pure vanilla web tech
+
+3
+00:00:04,902 --> 00:00:06,341
+for both desktop and mobile
+
+4
+00:00:07,402 --> 00:00:10,075
+Write effortlessly with Edit Split and
+
+5
+00:00:09,808 --> 00:00:12,602
+Preview modes live word counts callouts
+
+6
+00:00:12,827 --> 00:00:14,827
+tables and code blocks with one-click
+
+7
+00:00:14,831 --> 00:00:15,232
+copy
+
+8
+00:00:16,302 --> 00:00:17,811
+Connect your notes with Wiki Links
+
+9
+00:00:17,941 --> 00:00:20,909
+automatic backlinks inline hashtags and a
+
+10
+00:00:20,618 --> 00:00:21,762
+live document outline
+
+11
+00:00:22,826 --> 00:00:24,949
+Toggle task checklists directly in Preview
+
+12
+00:00:24,960 --> 00:00:27,410
+mode pin priority pages and jump
+
+13
+00:00:27,413 --> 00:00:29,072
+anywhere instantly with Control K
+
+14
+00:00:30,046 --> 00:00:32,110
+Switch between Warm Cream and Obsidian
+
+15
+00:00:32,121 --> 00:00:34,500
+Dark themes or install Folio as
+
+16
+00:00:34,280 --> 00:00:36,072
+a standalone app with full offline
+
+17
+00:00:36,084 --> 00:00:36,555
+caching
+
+18
+00:00:37,626 --> 00:00:39,666
+Import and export anytime in Markdown
+
+19
+00:00:39,949 --> 00:00:43,728
+HTML PDF or JSON backups Your
+
+20
+00:00:43,578 --> 00:00:45,532
+notes stay yours start writing in
+
+21
+00:00:45,276 --> 00:00:45,748
+Folio
