@@ -1,0 +1,11 @@
+.git
+.github
+.gitignore
+.vercel
+reel
+tests
+serve.mjs
+README.md
+SECURITY.md
+LICENSE
+*.log

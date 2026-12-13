@@ -22,3 +22,5 @@ reel/audio/*.mp3
 # Logs & Temp
 *.log
 npm-debug.log*
+.vercel
+
